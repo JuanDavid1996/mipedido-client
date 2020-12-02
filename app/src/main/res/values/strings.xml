@@ -5,4 +5,6 @@
     <string name="title_shopping_cart">Bolsa</string>
     <string name="title_favorites">Favoritos</string>
     <string name="title_profile">Perfil</string>
+    <string name="search">Buscar</string>
+    <string name="stores">Tiendas</string>
 </resources>

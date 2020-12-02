@@ -14,4 +14,13 @@
         <item name="android:windowNoTitle">true</item>
     </style>
 
+    <style name="Toolbar.TitleText" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textSize">28sp</item>
+    </style>
+
+    <style name="TitleSection" parent="TextAppearance.AppCompat.Title">
+        <item name="android:textColor">@color/primary_text_color</item>
+        <item name="android:textAlignment">textStart</item>
+    </style>
+
 </resources>

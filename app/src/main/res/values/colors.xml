@@ -4,6 +4,7 @@
     <color name="colorPrimaryDark">#293D28</color>
     <color name="colorAccent">#B6D2FF</color>
 
+    <color name="app_title_color">#14a44d</color>
 
     <color name="app_background">#f6f6f6</color>
     <color name="hint_color">#939393</color>
