@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#67AA94</color>
+    <color name="colorPrimaryDark">#293D28</color>
+    <color name="colorAccent">#B6D2FF</color>
+
+
+    <color name="app_background">#f6f6f6</color>
+    <color name="hint_color">#939393</color>
+    <color name="whiteColor">#fff</color>
+    <color name="button_action">#15a44e</color>
+    <color name="discount_price">#ff5c5c</color>
+    <color name="primary_text_color">#1e1e1e</color>
+    <color name="secondary_text_color">#9c9c9c</color>
+    <color name="icon_color">#19a550</color>
+    <color name="icon_secondary_color">#bcbcbc</color>
+    <color name="like_color">#ff2929</color>
+
+</resources>
