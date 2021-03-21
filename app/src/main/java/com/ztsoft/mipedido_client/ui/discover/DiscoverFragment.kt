@@ -5,11 +5,14 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
+import androidx.lifecycle.ViewModelProvider
 import com.ztsoft.mipedido_client.R
 
 class DiscoverFragment : Fragment() {
 
-    private lateinit var homeViewModel: DiscoverViewModel
+    private val homeViewModel by lazy {
+        ViewModelProvider(this).get(DiscoverViewModel::class.java)
+    }
 
     override fun onCreateView(
             inflater: LayoutInflater,
